@@ -376,6 +376,23 @@
     header.hero {
     background-color: #ffffff !important;
 }
+    header.hero {
+    position: relative;
+    background: transparent !important;
+    isolation: isolate;
+}
+
+header.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    transform: translateX(-50%);
+    background: #ffffff;
+    z-index: -1;
+}
   </style>
 </head>
 
