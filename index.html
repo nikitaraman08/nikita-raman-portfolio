@@ -99,7 +99,18 @@
       color: var(--muted);
       font-size: 16px;
     }
+    .hero-animation {
+    margin-bottom: 24px;
+    width: 160px;
+}
 
+.hero-animation video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+    object-fit: contain;
+}
     .hero-actions {
       display: flex;
       gap: 15px;
@@ -333,6 +344,11 @@
         Exploring the intersection of product thinking, human behaviour
         and emerging technology.
       </p>
+      <div class="hero-animation">
+    <video autoplay loop muted playsinline>
+        <source src="hi-animation.mp4" type="video/mp4">
+    </video>
+</div>
      <div class="hero-actions">
     <a class="button primary" href="#work">Explore my work ↗</a>
     <a class="button" href="Nikita%20Raman%20CV.pdf" download>Download CV ↓</a>
